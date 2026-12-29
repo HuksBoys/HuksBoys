@@ -2,9 +2,11 @@
   <img src="karakter-lompat.gif" alt="Animasi karakter lompat" width="100%">
 </p>
 
-<img src="avatar.png" align="left" width="260" alt="Avatar HuksBoys">
+<p align="center">
+  <img src="banner.svg" alt="Selamat datang di profil HuksBoys" width="100%">
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&color=E5263A&width=450&lines=Hi%2C+saya+HuksBoys+%F0%9F%91%8B;Selamat+datang+di+profil+saya" alt="Hi, saya HuksBoys">
+<img src="avatar.png" align="left" width="260" alt="Avatar HuksBoys">
 
 ### 📫 Kontak
 - 🌐 Portofolio: [HuksBoys.vercel.app](https://HuksBoys.vercel.app)
