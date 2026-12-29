@@ -1,4 +1,8 @@
-<img src="avatar.png" align="right" width="260" alt="Avatar HuksBoys">
+<p align="center">
+  <img src="karakter-lompat.gif" alt="Animasi karakter lompat" width="100%">
+</p>
+
+<img src="avatar.png" align="left" width="260" alt="Avatar HuksBoys">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&color=E5263A&width=450&lines=Hi%2C+saya+HuksBoys+%F0%9F%91%8B;Selamat+datang+di+profil+saya" alt="Hi, saya HuksBoys">
 
@@ -6,7 +10,7 @@
 - 🌐 Portofolio: [HuksBoys.vercel.app](https://HuksBoys.vercel.app)
 - ✉️ Email: [bagusiswahyudi00@gmail.com](mailto:bagusiswahyudi00@gmail.com)
 
-<br clear="right">
+<br clear="left">
 
 ### 💻 Bahasa Pemrograman
 <p>
@@ -35,8 +39,4 @@
 <p>
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows">
-</p>
-
-<p align="center">
-  <img src="karakter-lompat.gif" alt="Animasi karakter lompat" width="100%">
 </p>
