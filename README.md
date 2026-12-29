@@ -1,52 +1,42 @@
-<div align="center">
+<img src="avatar.png" align="right" width="260" alt="Avatar HuksBoys">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7a1012,100:e0392f&height=200&section=header&text=Halo,%20saya%20USERNAME&fontSize=42&fontColor=fff3e0&fontAlignY=35" width="100%" alt="banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&color=E5263A&width=450&lines=Hi%2C+saya+HuksBoys+%F0%9F%91%8B;Selamat+datang+di+profil+saya" alt="Hi, saya HuksBoys">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=E0392F&center=true&vCenter=true&width=600&lines=Selamat+datang+di+profilku!;Suka+ngoding+%26+belajar+hal+baru;Press+START+to+continue..." alt="typing" />
+### 📫 Kontak
+- 🌐 Portofolio: [HuksBoys.vercel.app](https://HuksBoys.vercel.app)
+- ✉️ Email: [bagusiswahyudi00@gmail.com](mailto:bagusiswahyudi00@gmail.com)
 
-</div>
+<br clear="right">
 
-<br />
+### 💻 Bahasa Pemrograman
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML">
+</p>
 
-<img align="right" src="./teto.jpeg" width="300" alt="Pixel art Kasane Teto" />
+### 🧩 Framework
+<p>
+  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+</p>
 
-### 🎮 Player Profile
+### 🗄️ Database
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase">
+</p>
 
-```yaml
-nama    : NAMA KAMU
-class   : Web Developer
-lokasi  : Indonesia
-quest   : Belajar React & Go
-hobi    : Ngoding, game, musik
-status  : Terbuka untuk kolaborasi
-```
+### 🖥️ Sistem Operasi
+<p>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows">
+</p>
 
-### 📫 Hubungi Saya
-
-[![Instagram](https://img.shields.io/badge/Instagram-b3231f?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/USERNAME)
-[![Email](https://img.shields.io/badge/Email-2b3a42?style=for-the-badge&logo=gmail&logoColor=white)](mailto:emailkamu@example.com)
-
-<br clear="right" />
-
----
-
-<div align="center">
-
-### ⚔️ Inventory
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,go,git,docker,vscode" alt="skills" />
-
-### 📊 Stats
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&bg_color=1f2a30&title_color=ff5a4f&icon_color=ff5a4f&text_color=f3ead2" alt="stats" />
-<img height="165" src="https://streak-stats.demolab.com?user=USERNAME&hide_border=true&background=1f2a30&ring=e0392f&fire=ff5a4f&currStreakLabel=ff5a4f&sideLabels=f3ead2&currStreakNum=f3ead2&sideNums=f3ead2&dates=a9b5a0" alt="streak" />
-
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=USERNAME&color=b3231f&style=for-the-badge&label=PENGUNJUNG" alt="pengunjung" />
-
-<sub>Pixel art: @TheryaMcKenzie</sub>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7a1012,100:e0392f&height=110&section=footer" width="100%" alt="footer" />
+<p align="center">
+  <img src="karakter-lompat.gif" alt="Animasi karakter lompat" width="100%">
+</p>
