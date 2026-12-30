@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="avatar.png" width="30%" alt="Avatar HuksBoys">
-  <img src="box.svg" width="68%" alt="Kotak info HuksBoys">
+  <img src="box.svg" width="68%" alt="Tentang HuksBoys">
 </p>
 
 ### 💻 Bahasa Pemrograman
@@ -40,6 +40,7 @@
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows">
 </p>
 
-### 📫 Kontak
-- 🌐 Portofolio: [HuksBoys.vercel.app](https://HuksBoys.vercel.app)
-- ✉️ Email: [bagusiswahyudi00@gmail.com](mailto:bagusiswahyudi00@gmail.com)
+<p align="center">
+  <a href="https://HuksBoys.vercel.app"><img src="porto.svg" alt="Portofolio"></a>
+  <a href="mailto:bagusiswahyudi00@gmail.com"><img src="email.svg" alt="Email"></a>
+</p>
