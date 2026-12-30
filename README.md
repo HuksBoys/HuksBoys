@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="banner-teto.svg" alt="Selamat datang di profil HuksBoys" width="100%">
+  <img src="banner-kanan.svg" alt="Selamat datang di profil HuksBoys" width="100%">
 </p>
 
 <p align="center">
