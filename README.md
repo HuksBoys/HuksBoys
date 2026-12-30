@@ -6,13 +6,10 @@
   <img src="banner.svg" alt="Selamat datang di profil HuksBoys" width="100%">
 </p>
 
-<img src="avatar.png" align="left" width="260" alt="Avatar HuksBoys">
-
-### 📫 Kontak
-- 🌐 Portofolio: [HuksBoys.vercel.app](https://HuksBoys.vercel.app)
-- ✉️ Email: [bagusiswahyudi00@gmail.com](mailto:bagusiswahyudi00@gmail.com)
-
-<br clear="left">
+<p align="center">
+  <img src="avatar.png" width="30%" alt="Avatar HuksBoys">
+  <img src="box.svg" width="68%" alt="Kotak info HuksBoys">
+</p>
 
 ### 💻 Bahasa Pemrograman
 <p>
@@ -42,3 +39,7 @@
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
   <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge" alt="Windows">
 </p>
+
+### 📫 Kontak
+- 🌐 Portofolio: [HuksBoys.vercel.app](https://HuksBoys.vercel.app)
+- ✉️ Email: [bagusiswahyudi00@gmail.com](mailto:bagusiswahyudi00@gmail.com)
